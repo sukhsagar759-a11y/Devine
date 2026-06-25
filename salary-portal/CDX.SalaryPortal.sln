@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CDX.SalaryPortal.Api", "CDX.SalaryPortal.Api\CDX.SalaryPortal.Api.csproj", "{5F6336CD-DDCA-435F-A761-F3D0014F010E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CDX.SalaryPortal.Application", "CDX.SalaryPortal.Application\CDX.SalaryPortal.Application.csproj", "{8ED240AE-2ED6-4D68-9EEA-C7AE55768869}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CDX.SalaryPortal.Domain", "CDX.SalaryPortal.Domain\CDX.SalaryPortal.Domain.csproj", "{DB69D04D-70AB-4C33-8581-83E1528A7F3F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CDX.SalaryPortal.Infrastructure", "CDX.SalaryPortal.Infrastructure\CDX.SalaryPortal.Infrastructure.csproj", "{2AAF2C4B-2646-42E4-98F4-02E533FFCA63}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5F6336CD-DDCA-435F-A761-F3D0014F010E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5F6336CD-DDCA-435F-A761-F3D0014F010E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5F6336CD-DDCA-435F-A761-F3D0014F010E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5F6336CD-DDCA-435F-A761-F3D0014F010E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8ED240AE-2ED6-4D68-9EEA-C7AE55768869}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8ED240AE-2ED6-4D68-9EEA-C7AE55768869}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8ED240AE-2ED6-4D68-9EEA-C7AE55768869}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8ED240AE-2ED6-4D68-9EEA-C7AE55768869}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DB69D04D-70AB-4C33-8581-83E1528A7F3F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DB69D04D-70AB-4C33-8581-83E1528A7F3F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DB69D04D-70AB-4C33-8581-83E1528A7F3F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DB69D04D-70AB-4C33-8581-83E1528A7F3F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2AAF2C4B-2646-42E4-98F4-02E533FFCA63}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2AAF2C4B-2646-42E4-98F4-02E533FFCA63}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2AAF2C4B-2646-42E4-98F4-02E533FFCA63}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2AAF2C4B-2646-42E4-98F4-02E533FFCA63}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
